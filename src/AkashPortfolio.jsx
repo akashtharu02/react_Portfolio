@@ -29,7 +29,7 @@ const PROJECTS = [
     title: "Weather Data Fetcher",
     desc: "Responsive weather data fetcher using vanilla JS and OpenWeatherMap API.",
     img: "img/Weather App.png",
-    link: "http://akash424.com.np/",
+    link: "https://weather-web-gamma-sand.vercel.app/",
     cats: ["website", "webapp", "graphic", "other"],
   },
   {
