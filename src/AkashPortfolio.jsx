@@ -851,10 +851,10 @@ function ContactSection() {
             Let's Connect 👉🏻
           </h4>
           <p className="text-gray-400 text-sm leading-relaxed mb-6">
-            Let's collaborate and exchange our expertise to create impactful
-            projects. Together, we can build innovative solutions, learn from
-            each other's experiences, and push the boundaries of creativity and
-            technology.
+            Let's collaborate and exchange our expertise and ideas to create
+            impactful projects. Together, we can build innovative solutions,
+            learn from each other's experiences, and push the boundaries of
+            creativity and technology.
           </p>
           <div className="flex flex-col gap-3 mb-6">
             {[
